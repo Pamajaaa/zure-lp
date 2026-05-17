@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7f9fc;
+  --foreground: #0b1220;
+  --surface: #ffffff;
+  --surface-muted: #f1f4fa;
+  --border: #e5e9f2;
+  --muted: #64748b;
+  --accent: #34d4c0;
+  --accent-2: #60c6ff;
+  --accent-soft: #e6fbf6;
+  --shadow-soft: 0 8px 30px rgba(15, 23, 42, 0.06);
+  --shadow-hover: 0 20px 60px rgba(15, 23, 42, 0.12);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-border: var(--border);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-accent-soft: var(--accent-soft);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+html, body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+body {
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Grid background for hero */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.9) 0%, transparent 70%);
+  -webkit-mask-image: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.9) 0%, transparent 70%);
+}
+
+.bg-radial-mint {
+  background: radial-gradient(circle at 20% 20%, rgba(52, 212, 192, 0.18), transparent 50%),
+              radial-gradient(circle at 80% 30%, rgba(96, 198, 255, 0.18), transparent 55%);
+}
+
+.glow-accent {
+  box-shadow: 0 10px 40px -10px rgba(52, 212, 192, 0.45);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Subtle scroll smooth */
+html { scroll-behavior: smooth; }
